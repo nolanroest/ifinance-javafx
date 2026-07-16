@@ -1,0 +1,7 @@
+target/
+.idea/
+*.iml
+derby.log
+iFinanceDB/
+*.lck
+
